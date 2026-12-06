@@ -1,0 +1,20 @@
+{
+  "name": "py_geth",
+  "package": "py-geth",
+  "version": "1.0.0",
+  "title": "مكتبة py_geth — مكتبة geth للغة APL للغة APL",
+  "description": "مكتبة geth للغة APL. كلمات عربية للغة APL تلف حزمة geth.",
+  "entry": "py_geth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py-geth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py_geth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py_geth"
+}
